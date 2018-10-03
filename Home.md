@@ -21,5 +21,10 @@ To alleviate packet loss in the window, TCP Hybla uses Selective Acknowledgement
 Another enhancement of TCP Hybla is packet spacing during transmission. As previously stated, Hybla results in a larger cwnd size which can result in erratic transmission bursts. These bursts can be smoothed out using more intermittent transmissions and spacing each transmission out over a period of  time. TCP Hybla is well suited for satellite transmissions and other connections that typically have a high RTT.
 
 # Resources
-* https://www.nsnam.org/overview/projects/direct-code-execution/
-* https://elixir.bootlin.com/linux/v4.4/source/net/ipv4/tcp_hybla.c
+* <a href="https://www.nsnam.org/overview/projects/direct-code-execution/">Direct Code Execution</a>
+* <a href="https://elixir.bootlin.com/linux/v4.4/source/net/ipv4/tcp_hybla.c">Linux kernel code</a>
+
+# week 1
+* Creating a Github repository.
+* Creating wiki page.
+* Study ns3,DCE and TCP Hybla.
