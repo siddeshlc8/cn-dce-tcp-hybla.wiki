@@ -10,13 +10,16 @@ the implementation of different TCPs in ns-3. All the projects listed are of dir
 ns-3 community.
 
 <h2>About Project</h2>
-Validate the ns-3 implementation of TCP Hybla
+Validate the ns-3 implementation of TCP Hybla.
 
-In this project, the aim is to validate ns-3 TCP Hybla implementation by
-comparing the results obtained from it to those obtained by simulating Linux TCP Hybla.
+In this project, the aim is to validate ns-3 TCP Hybla implementation by comparing the results obtained from it to those obtained by simulating Linux TCP Hybla.
 
 <h2>TCP Hybla</h2>
 A key component of TCP is a congestion-control mechanism. One of the newer congestion algorithms that aims to improve network connection performance is TCP Hybla. Hybla is designed to address some of the negative effects of long network Round-Trip Times (RTT) to include reduction of the Congestion Window (cwnd) growth rate, and multiple losses in one Congestion Window. To address the issue of slow cwnd increase, TCP Hybla removes the reliance on RTT from the cwnd algorithm. This is done by adjusting the size of the cwnd to a normalized ratio of the previous window which results in a larger average cwnd as shown in the calculations below:<br><br>
 <img src="https://zymitry.com/wp-content/uploads/2018/01/hybla-300x149.png"> <br>
 To alleviate packet loss in the window, TCP Hybla uses Selective Acknowledgement (SACK) which allows the sender to know exactly which packets have been sent successfully, and the ability to send more than one packet per RTT. <br><br>
 Another enhancement of TCP Hybla is packet spacing during transmission. As previously stated, Hybla results in a larger cwnd size which can result in erratic transmission bursts. These bursts can be smoothed out using more intermittent transmissions and spacing each transmission out over a period of  time. TCP Hybla is well suited for satellite transmissions and other connections that typically have a high RTT.
+
+# Resources
+* https://www.nsnam.org/overview/projects/direct-code-execution/
+* https://elixir.bootlin.com/linux/v4.4/source/net/ipv4/tcp_hybla.c
