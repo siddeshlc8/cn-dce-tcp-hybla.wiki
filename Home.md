@@ -28,3 +28,9 @@ Another enhancement of TCP Hybla is packet spacing during transmission. As previ
 * Creating a Github repository.
 * Creating wiki page.
 * Study ns3,DCE and TCP Hybla.
+
+#week 2
+*Getting started with DCE
+*Installing DCE on systems
+*Running sample scripts of DCE
+*Running iperf example in DCE and generating output
