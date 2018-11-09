@@ -12,12 +12,46 @@ We use DCE to run both kernel version of TCP Hybla and ns3 version of TCP hybla 
 
 ## Simulation of TCP Hybla over Dumbbell Topology
 ### Linux
+
 Using Linux Stack, the congestion window and queue graphs are as follows.
+
+### cwndA
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/CwndA.png|alt=octocat]]
+<br>
+### cwndB 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/CwndB.png|alt=octocat]]
+<br>
+### cwndC 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/CwndC.png|alt=octocat]]
+<br>
+### cwndD 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/CwndD.png|alt=octocat]]
+<br>
+### cwndE 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/CwndE.png|alt=octocat]]
+<br>
+### Queue 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/Queue.png|alt=octocat]]
+<br>
 
 ### ns3
 Using ns3 stack, the congestion window and queue graphs are as shown below.
 
-
-
-
-
+### cwndA
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/ns3/CwndA.png|alt=octocat]]
+<br>
+### cwndB 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/ns3/CwndB.png|alt=octocat]]
+<br>
+### cwndC 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/ns3/CwndC.png|alt=octocat]]
+<br>
+### cwndD 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/ns3/CwndD.png|alt=octocat]]
+<br>
+### cwndE 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/ns3/CwndE.png|alt=octocat]]
+<br>
+### Queue 
+[[https://github.com/siddeshlc8/cn-dce-tcp-hybla/blob/master/Results/images/ns3/Queue.png|alt=octocat]]
+<br>
