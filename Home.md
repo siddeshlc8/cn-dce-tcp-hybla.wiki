@@ -6,7 +6,7 @@ Siddesh LC (16CO144) - <siddeshlc8@gmail.com>
 
 Shreyas Pandith (16CO142) - <shreyaspandith98@gmail.com>
 
-Praveen Naik S (16Co133) - <praveennaik.s@gmaiil.com>
+Praveen Naik S (16CO133) - <praveennaik.s@gmaiil.com>
 
 ## **Project Topic:**
 
