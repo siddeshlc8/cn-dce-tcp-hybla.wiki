@@ -11,6 +11,7 @@ The following results are obtained over dumbbell topology with two nodes on eith
 * Delay between two routers : 50ms
 * Delay between node A and router : 5ms
 * Delay between node B and router : 5ms
+* Initial congestion window size : 10
 
 Also during simulation ECN is disabled.
 With enabling Prr the graphs obtained are shown below.
@@ -40,6 +41,7 @@ The following results are obtained over dumbbell topology with five nodes on eit
 * Delay between node C and router : 5ms
 * Delay between node D and router : 5ms
 * Delay between node E and router : 5ms
+* Initial congestion window size : 10
 
 Also during simulation ECN is disabled.
 With enabling Prr the graphs obtained are shown below.
