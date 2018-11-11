@@ -11,6 +11,19 @@ The toplology designed consists of 2 intermediate routers connected via a point 
 We use DCE to run both kernel version of TCP Hybla and ns3 version of TCP hybla and generate graphs of Congestion window of end nodes and Queue of intermediate routers. 
 
 ## Simulation of TCP Hybla over Dumbbell Topology
+
+The following results are obtained with parameters set as shown.
+* Bandwidth between node and router : 150 Mbps
+* Bandwidth between router and router : 150 Mbps
+* Delay between two routers : 0.00075ms
+* Delay between node A and router : 0.00025ms
+* Delay between node B and router : 0.00010ms
+* Delay between node C and router : 0.00005ms
+* Delay between node D and router : 0.00025ms
+* Delay between node E and router : 0.00005ms
+
+Also during simulation ECN is disabled.
+With enabling Prr the graphs obtained are shown below.
 ### Linux
 
 Using Linux Stack, the congestion window and queue graphs are as follows.
