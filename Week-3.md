@@ -12,7 +12,7 @@ We use DCE to run both kernel version of TCP Hybla and ns3 version of TCP hybla 
 
 ## Simulation of TCP Hybla over Dumbbell Topology
 
-The following results are obtained with parameters set as shown.
+The following results are obtained over dumbbell topology with five nodes on either side of the routers with parameters set as shown.
 * Bandwidth between node and router : 150 Mbps
 * Bandwidth between router and router : 150 Mbps
 * Delay between two routers : 0.00075ms
